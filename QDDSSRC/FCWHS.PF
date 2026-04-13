@@ -1,0 +1,8 @@
+A          R FCWHREC                   TEXT('Warehouse Master')
+     A            WHID           5A         TEXT('Warehouse ID')
+     A            WHNAM         30A         TEXT('Warehouse Name')
+     A            WHLOC         60A         TEXT('Location / Address')
+     A            WHCAP         11P 0       TEXT('Storage Capacity Units')
+     A            WHST           1A         TEXT('Status A=Active I=Inactive')
+     A            WHCDT          8P 0       TEXT('Created Date YYYYMMDD')
+     A          K WHID

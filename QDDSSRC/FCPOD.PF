@@ -1,0 +1,11 @@
+A          R FCPDREC                   TEXT('Purchase Order Detail')
+     A            PDPOID         8P 0       TEXT('PO Number')
+     A            PDLIN          3P 0       TEXT('Line Number')
+     A            PDPRID         8A         TEXT('Product ID')
+     A            PDQTY         13P 3       TEXT('Quantity Ordered')
+     A            PDQRC         13P 3       TEXT('Quantity Received')
+     A            PDPRC         11P 2       TEXT('Unit Price')
+     A            PDAMT         15P 2       TEXT('Line Amount')
+     A            PDST           1A         TEXT('Line Status O=Open C=Closed')
+     A          K PDPOID
+     A          K PDLIN

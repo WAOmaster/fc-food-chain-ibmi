@@ -1,0 +1,51 @@
+A                                      DSPSIZ(24 80 *DS3)
+     A          R PRDSFL                    SFL
+     A            POPT           1A  B 12  2
+     A            SPRID          8A  O 12  5
+     A            SPNAM         25A  O 12 15
+     A            SPCAT         12A  O 12 42
+     A            SPPRC         12A  O 12 56
+     A            SPST           1A  O 12 70
+     A          R PRDSFLC                   SFLCTL(PRDSFL)
+     A                                      SFLSIZ(0009)
+     A                                      SFLPAG(0008)
+     A  90                                  SFLCLR
+     A  91                                  SFLDSP
+     A  91                                  SFLDSPCTL
+     A  89                                  SFLEND(*MORE)
+     A                                      CA03(03 'F3=Exit')
+     A                                      CA06(06 'F6=Add')
+     A                                      CA12(12 'F12=Cancel')
+     A                                  1 30'PRODUCT MAINTENANCE'
+     A                                  3  2'Type option, press Enter.'
+     A                                  5  2'2=Change  4=Delete  5=View'
+     A                                  7  2'Opt'
+     A                                  7  6'Prod ID'
+     A                                  7 15'Name'
+     A                                  7 42'Category'
+     A                                  7 56'Price'
+     A                                  7 70'St'
+     A          R PRDDET
+     A                                      CA03(03 'F3=Exit')
+     A                                      CA12(12 'F12=Cancel')
+     A                                  1 30'PRODUCT DETAIL'
+     A                                  4  2'Product ID   . .'
+     A            DPRID          8A  B  4 20
+     A                                  6  2'Name . . . . . .'
+     A            DPNAM         40A  B  6 20
+     A                                  8  2'Category . . . .'
+     A            DPCAT         15A  B  8 20
+     A                                 10  2'Unit of Measure .'
+     A            DPUOM          5A  B 10 20
+     A                                 12  2'Unit Cost  . . .'
+     A            DPCST         14A  B 12 20
+     A                                 14  2'Selling Price  .'
+     A            DPPRC         14A  B 14 20
+     A                                 16  2'Weight (kg)  . .'
+     A            DPWT          12A  B 16 20
+     A                                 18  2'Description  . .'
+     A            DPDSC         60A  B 18 20
+     A                                 20  2'Status (A/I) . .'
+     A            DPST           1A  B 20 20
+     A            DPMSG         78A  O 22  2
+     A                                 24  2'F3=Exit  F12=Cancel'

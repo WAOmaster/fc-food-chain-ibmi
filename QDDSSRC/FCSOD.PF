@@ -1,0 +1,12 @@
+A          R FCSDREC                   TEXT('Sales Order Detail')
+     A            SDSO           8P 0       TEXT('SO Number')
+     A            SDLIN          3P 0       TEXT('Line Number')
+     A            SDPRID         8A         TEXT('Product ID')
+     A            SDQTY         13P 3       TEXT('Quantity Ordered')
+     A            SDQSH         13P 3       TEXT('Quantity Shipped')
+     A            SDPRC         11P 2       TEXT('Unit Price')
+     A            SDAMT         15P 2       TEXT('Line Amount')
+     A            SDWID          5A         TEXT('Warehouse ID')
+     A            SDST           1A         TEXT('Line Status O=Open C=Closed')
+     A          K SDSO
+     A          K SDLIN

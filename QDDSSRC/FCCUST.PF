@@ -1,0 +1,12 @@
+A          R FCCUREC                   TEXT('Customer Master')
+     A            CUID           8A         TEXT('Customer ID')
+     A            CUNAM         40A         TEXT('Customer Name')
+     A            CUCNT         30A         TEXT('Contact Person')
+     A            CUPH          15A         TEXT('Phone')
+     A            CUEM          50A         TEXT('Email')
+     A            CUADR         60A         TEXT('Address')
+     A            CUCRD         15P 2       TEXT('Credit Limit')
+     A            CUST           1A         TEXT('Status A=Active I=Inactive')
+     A            CUCDT          8P 0       TEXT('Created Date YYYYMMDD')
+     A            CUUDT          8P 0       TEXT('Updated Date YYYYMMDD')
+     A          K CUID

@@ -1,0 +1,11 @@
+A          R FCSHREC                   TEXT('Shipment Header')
+     A            SHID           8P 0       TEXT('Shipment Number')
+     A            SHSOID         8P 0       TEXT('SO Number')
+     A            SHWID          5A         TEXT('Warehouse ID')
+     A            SHSDT          8P 0       TEXT('Ship Date YYYYMMDD')
+     A            SHSTM          6P 0       TEXT('Ship Time HHMMSS')
+     A            SHTRK         30A         TEXT('Tracking Number')
+     A            SHCAR         20A         TEXT('Carrier')
+     A            SHNTS        200A         TEXT('Notes')
+     A            SHSBY         10A         TEXT('Shipped By')
+     A          K SHID

@@ -1,0 +1,12 @@
+A          R FCSOREC                   TEXT('Sales Order Header')
+     A            SOID           8P 0       TEXT('SO Number')
+     A            SOCUID         8A         TEXT('Customer ID')
+     A            SOST           2A         TEXT('Status DR/CF/PK/SH/CL/CN')
+     A            SOODT          8P 0       TEXT('Order Date YYYYMMDD')
+     A            SORVDT         8P 0       TEXT('Required Delivery Date')
+     A            SOTAMT        15P 2       TEXT('Total Amount')
+     A            SONTS        200A         TEXT('Notes')
+     A            SOCDT          8P 0       TEXT('Created Date YYYYMMDD')
+     A            SOUDT          8P 0       TEXT('Updated Date YYYYMMDD')
+     A            SOCFBY        10A         TEXT('Confirmed By')
+     A          K SOID

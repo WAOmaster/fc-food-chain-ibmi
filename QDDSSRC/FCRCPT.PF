@@ -1,0 +1,9 @@
+A          R FCRCREC                   TEXT('Goods Receipt Header')
+     A            RCID           8P 0       TEXT('Receipt Number')
+     A            RCPOID         8P 0       TEXT('PO Number')
+     A            RCWID          5A         TEXT('Warehouse ID')
+     A            RCRDT          8P 0       TEXT('Receipt Date YYYYMMDD')
+     A            RCRTM          6P 0       TEXT('Receipt Time HHMMSS')
+     A            RCNTS        200A         TEXT('Notes')
+     A            RCRBY         10A         TEXT('Received By')
+     A          K RCID

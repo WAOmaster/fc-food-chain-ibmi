@@ -1,0 +1,45 @@
+A                                      DSPSIZ(24 80 *DS3)
+     A          R SUPSFL                    SFL
+     A            SOPT           1A  B 12  2
+     A            SSUID          8A  O 12  5
+     A            SSNAM         30A  O 12 15
+     A            SSPH          15A  O 12 47
+     A            SSST           1A  O 12 64
+     A          R SUPSFLC                   SFLCTL(SUPSFL)
+     A                                      SFLSIZ(0009)
+     A                                      SFLPAG(0008)
+     A  90                                  SFLCLR
+     A  91                                  SFLDSP
+     A  91                                  SFLDSPCTL
+     A  89                                  SFLEND(*MORE)
+     A                                      CA03(03 'F3=Exit')
+     A                                      CA06(06 'F6=Add')
+     A                                      CA12(12 'F12=Cancel')
+     A                                  1 30'SUPPLIER MAINTENANCE'
+     A                                  3  2'Type option, press Enter.'
+     A                                  5  2'2=Change  4=Delete  5=View'
+     A                                  7  2'Opt'
+     A                                  7  6'Sup ID'
+     A                                  7 15'Name'
+     A                                  7 47'Phone'
+     A                                  7 64'St'
+     A          R SUPDET
+     A                                      CA03(03 'F3=Exit')
+     A                                      CA12(12 'F12=Cancel')
+     A                                  1 30'SUPPLIER DETAIL'
+     A                                  4  2'Supplier ID  . .'
+     A            DSUID          8A  B  4 20
+     A                                  6  2'Name . . . . . .'
+     A            DSNAM         40A  B  6 20
+     A                                  8  2'Contact  . . . .'
+     A            DSCNT         30A  B  8 20
+     A                                 10  2'Phone  . . . . .'
+     A            DSPH          15A  B 10 20
+     A                                 12  2'Email  . . . . .'
+     A            DSEM          50A  B 12 20
+     A                                 14  2'Address  . . . .'
+     A            DSADR         60A  B 14 20
+     A                                 16  2'Status (A/I) . .'
+     A            DSST           1A  B 16 20
+     A            DSMSG         78A  O 22  2
+     A                                 24  2'F3=Exit  F12=Cancel'

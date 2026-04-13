@@ -1,0 +1,16 @@
+# IBM i compiled objects — these live on the system, never in source control
+# (compiled from the source members in QDDSSRC / QRPGLESRC / QCLSRC)
+
+# Editor / OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Local build / log artifacts
+*.log
+*.tmp
+
+# NOTE: .PF, .LF, .DSPF, .RPGLE, .SQLRPGLE extensions are SOURCE files
+# and are intentionally tracked in this repository.

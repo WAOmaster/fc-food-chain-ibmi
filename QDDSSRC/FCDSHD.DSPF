@@ -1,0 +1,18 @@
+A                                      DSPSIZ(24 80 *DS3)
+     A                                      CHGINPDFT(CS)
+     A          R MAINMNU
+     A                                      CA03(03 'F3=Exit')
+     A                                  1 28'FOOD CHAIN WORKFLOW SYSTEM'
+     A                                  3  2'Select one of the following:'
+     A                                  5  5'1. Supplier Maintenance'
+     A                                  7  5'2. Customer Maintenance'
+     A                                  9  5'3. Product Maintenance'
+     A                                 11  5'4. Purchase Orders'
+     A                                 13  5'5. Sales Orders'
+     A                                 15  5'6. Stock Inquiry'
+     A                                 17  5'7. Goods Receipt'
+     A                                 19  5'8. Shipments'
+     A                                 21  5'X. Exit'
+     A                                 23  2'Option . . .'
+     A            OPTION         1A  B 23 15
+     A                                 24  2'F3=Exit'

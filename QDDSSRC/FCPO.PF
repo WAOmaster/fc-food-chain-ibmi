@@ -1,0 +1,12 @@
+A          R FCPOREC                   TEXT('Purchase Order Header')
+     A            POID           8P 0       TEXT('PO Number')
+     A            POSUID         8A         TEXT('Supplier ID')
+     A            POST           2A         TEXT('Status DR/SB/AP/PR/RC/CL/CN')
+     A            POODT          8P 0       TEXT('Order Date YYYYMMDD')
+     A            PORQDT         8P 0       TEXT('Required Date YYYYMMDD')
+     A            POTAMT        15P 2       TEXT('Total Amount')
+     A            PONTS        200A         TEXT('Notes')
+     A            POCDT          8P 0       TEXT('Created Date YYYYMMDD')
+     A            POUDT          8P 0       TEXT('Updated Date YYYYMMDD')
+     A            POAPBY        10A         TEXT('Approved By')
+     A          K POID

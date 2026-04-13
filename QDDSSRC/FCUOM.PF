@@ -1,0 +1,5 @@
+A          R FCUMREC                   TEXT('Unit of Measure')
+     A            UMID           5A         TEXT('UOM Code')
+     A            UMNAM         20A         TEXT('UOM Name')
+     A            UMDSC         50A         TEXT('Description')
+     A          K UMID

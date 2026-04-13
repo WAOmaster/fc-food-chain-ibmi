@@ -1,0 +1,11 @@
+A          R FCSKREC                   TEXT('Stock by Product+Warehouse')
+     A            SKPID          8A         TEXT('Product ID')
+     A            SKWID          5A         TEXT('Warehouse ID')
+     A            SKQOH         13P 3       TEXT('Qty On Hand')
+     A            SKQRS         13P 3       TEXT('Qty Reserved')
+     A            SKMIN         13P 3       TEXT('Min Reorder Qty')
+     A            SKMAX         13P 3       TEXT('Max Stock Level')
+     A            SKUDT          8P 0       TEXT('Updated Date YYYYMMDD')
+     A            SKUTM          6P 0       TEXT('Updated Time HHMMSS')
+     A          K SKPID
+     A          K SKWID

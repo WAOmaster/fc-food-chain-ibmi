@@ -1,0 +1,13 @@
+A          R FCPRREC                   TEXT('Product Master')
+     A            PRID           8A         TEXT('Product ID')
+     A            PRNAM         40A         TEXT('Product Name')
+     A            PRCAT         15A         TEXT('Category')
+     A            PRUOM          5A         TEXT('Unit of Measure')
+     A            PRCST         11P 2       TEXT('Unit Cost')
+     A            PRPRC         11P 2       TEXT('Selling Price')
+     A            PRWT           9P 3       TEXT('Weight kg')
+     A            PRDSC        100A         TEXT('Description')
+     A            PRST           1A         TEXT('Status A=Active I=Inactive')
+     A            PRCDT          8P 0       TEXT('Created Date YYYYMMDD')
+     A            PRUDT          8P 0       TEXT('Updated Date YYYYMMDD')
+     A          K PRID

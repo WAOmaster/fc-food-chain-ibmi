@@ -1,0 +1,63 @@
+A                                      DSPSIZ(24 80 *DS3)
+     A          R SODLSFL                   SFL
+     A            SLOPT          1A  B 16  2
+     A            SLLIN          3A  O 16  5
+     A            SLPRID         8A  O 16  9
+     A            SLPNAM        18A  O 16 19
+     A            SLQTY         10A  O 16 38
+     A            SLPRC         10A  O 16 50
+     A            SLAMT         12A  O 16 62
+     A          R SODLSFC                   SFLCTL(SODLSFL)
+     A                                      SFLSIZ(0006)
+     A                                      SFLPAG(0005)
+     A  90                                  SFLCLR
+     A  91                                  SFLDSP
+     A  91                                  SFLDSPCTL
+     A  89                                  SFLEND(*MORE)
+     A                                      CA03(03 'F3=Exit')
+     A                                      CA06(06 'F6=Add Line')
+     A                                      CA12(12 'F12=Cancel')
+     A                                  1 31'SALES ORDER ENTRY'
+     A                                  3  2'SO Number:'
+     A            HSOID         10A  O  3 13
+     A                                  3 30'Status:'
+     A            HSOST          2A  O  3 38
+     A                                  5  2'Customer ID:'
+     A            HSCUID         8A  B  5 15
+     A                                  5 30'Order Date:'
+     A            HSODT          8A  B  5 42
+     A                                  7  2'Req Date:'
+     A            HSRVDT         8A  B  7 12
+     A                                  7 30'Total Amt:'
+     A            HSTAMT        14A  O  7 41
+     A                                  9  2'2=Change  4=Delete'
+     A                                 11  2'Opt'
+     A                                 11  6'Lin'
+     A                                 11 10'Prod ID'
+     A                                 11 19'Name'
+     A                                 11 38'Qty'
+     A                                 11 50'Price'
+     A                                 11 62'Amount'
+     A          R SOFTR                     OVERLAY
+     A            HSMSG         78A  O 22  2
+     A                                 24  2'F3=Exit  F6=Add Line  F12=Cancel'
+     A          R SODET
+     A                                      CA03(03 'F3=Exit')
+     A                                      CA12(12 'F12=Cancel')
+     A                                  1 31'SALES ORDER DETAIL'
+     A                                  4  2'SO Number:'
+     A            DSSOID        10A  O  4 13
+     A                                  6  2'Customer ID . .'
+     A            DSCUID         8A  B  6 20
+     A                                  8  2'Order Date . . .'
+     A            DSODT          8A  B  8 20
+     A                                 10  2'Req Del Date . .'
+     A            DSRVDT         8A  B 10 20
+     A                                 12  2'Notes (line 1):'
+     A            DSNTS1        76A  B 13  2
+     A                                 15  2'Notes (line 2):'
+     A            DSNTS2        62A  B 16  2
+     A                                 18  2'Status . . . . .'
+     A            DSSOST         2A  O 18 20
+     A            DSMSG         78A  O 23  2
+     A                                 24  2'F3=Exit  F12=Cancel'

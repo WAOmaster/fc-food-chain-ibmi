@@ -1,0 +1,11 @@
+A          R FCSUREC                   TEXT('Supplier Master')
+     A            SUID           8A         TEXT('Supplier ID')
+     A            SUNAM         40A         TEXT('Supplier Name')
+     A            SUCNT         30A         TEXT('Contact Person')
+     A            SUPH          15A         TEXT('Phone')
+     A            SUEM          50A         TEXT('Email')
+     A            SUADR         60A         TEXT('Address')
+     A            SUST           1A         TEXT('Status A=Active I=Inactive')
+     A            SUCDT          8P 0       TEXT('Created Date YYYYMMDD')
+     A            SUUDT          8P 0       TEXT('Updated Date YYYYMMDD')
+     A          K SUID

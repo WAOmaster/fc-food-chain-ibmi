@@ -1,0 +1,16 @@
+A*============================================================
+     A* FCSUPPRD - FC Supplier-Product Link
+     A* Purpose  : Maps which suppliers supply which products,
+     A*            with lead time and preferred unit price.
+     A*            Used by FCBATCH for proper supplier assignment.
+     A* Key      : SPSUID (Supplier) + SPPRID (Product)
+     A*============================================================
+     A          R FCSPDREC                  TEXT('Supplier-Product Link')
+     A            SPSUID         8A         TEXT('Supplier ID')
+     A            SPPRID         8A         TEXT('Product ID')
+     A            SPLTDY         3P 0       TEXT('Lead Time Days')
+     A            SPPRC         11P 2       TEXT('Agreed Unit Price')
+     A            SPPFR          1A         TEXT('Preferred Y/N')
+     A            SPCDT          8P 0       TEXT('Created Date YYYYMMDD')
+     A          K SPSUID
+     A          K SPPRID

@@ -1,0 +1,57 @@
+A                                      DSPSIZ(24 80 *DS3)
+     A          R PODLSFL                   SFL
+     A            DLOPT          1A  B 16  2
+     A            DLLIN          3A  O 16  5
+     A            DLPRID         8A  O 16  9
+     A            DLPNAM        18A  O 16 19
+     A            DLQTY         10A  O 16 38
+     A            DLPRC         10A  O 16 50
+     A            DLAMT         12A  O 16 62
+     A          R PODLSFC                   SFLCTL(PODLSFL)
+     A                                      SFLSIZ(0006)
+     A                                      SFLPAG(0005)
+     A  90                                  SFLCLR
+     A  91                                  SFLDSP
+     A  91                                  SFLDSPCTL
+     A  89                                  SFLEND(*MORE)
+     A                                      CA03(03 'F3=Exit')
+     A                                      CA06(06 'F6=Add Line')
+     A                                      CA12(12 'F12=Cancel')
+     A                                  1 30'PURCHASE ORDER ENTRY'
+     A                                  3  2'PO Number:'
+     A            HPOID         10A  O  3 14
+     A                                  3 30'Status:'
+     A            HPOST          2A  O  3 38
+     A                                  5  2'Supplier ID:'
+     A            HPSUID         8A  B  5 15
+     A                                  5 30'Order Date:'
+     A            HPODT          8A  B  5 42
+     A                                  7  2'Req Date:'
+     A            HPRQDT         8A  B  7 12
+     A                                  7 30'Total Amt:'
+     A            HPTAMT        14A  O  7 41
+     A                                  9  2'2=Change  4=Delete'
+     A                                 11  2'Opt'
+     A                                 11  6'Lin'
+     A                                 11 10'Prod ID'
+     A                                 11 19'Name'
+     A                                 11 38'Qty'
+     A                                 11 50'Price'
+     A                                 11 62'Amount'
+     A          R POFTR                     OVERLAY
+     A            HPMSG         78A  O 22  2
+     A                                 24  2'F3=Exit  F6=Add Line  F12=Cancel'
+     A          R PONOTS
+     A                                      CA03(03 'F3=Exit')
+     A                                      CA12(12 'F12=Cancel')
+     A                                  1 30'PO NOTES'
+     A                                  4  2'PO Number:'
+     A            NNPOID        10A  O  4 13
+     A                                  6  2'Notes (line 1):'
+     A            HPNT1         76A  B  7  2
+     A                                  9  2'Notes (line 2):'
+     A            HPNT2         76A  B 10  2
+     A                                 12  2'Notes (line 3):'
+     A            HPNT3         48A  B 13  2
+     A            NNMSG         78A  O 22  2
+     A                                 24  2'F3=Exit  F12=Cancel'

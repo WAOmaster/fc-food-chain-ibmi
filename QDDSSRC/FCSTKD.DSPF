@@ -1,0 +1,52 @@
+A                                      DSPSIZ(24 80 *DS3)
+     A          R STKSFL                    SFL
+     A            TKPRID         8A  O 16  2
+     A            TKPNAM        20A  O 16 12
+     A            TKWID          5A  O 16 34
+     A            TKWNAM        15A  O 16 40
+     A            TKQOH         12A  O 16 57
+     A            TKMIN         10A  O 16 71
+     A          R STKSFLC                   SFLCTL(STKSFL)
+     A                                      SFLSIZ(0006)
+     A                                      SFLPAG(0005)
+     A  90                                  SFLCLR
+     A  91                                  SFLDSP
+     A  91                                  SFLDSPCTL
+     A  89                                  SFLEND(*MORE)
+     A                                      CA03(03 'F3=Exit')
+     A                                      CA05(05 'F5=Refresh')
+     A                                      CA12(12 'F12=Cancel')
+     A                                  1 32'STOCK INQUIRY'
+     A                                 12  2'Prod ID'
+     A                                 12 12'Product Name'
+     A                                 12 34'Whs'
+     A                                 12 40'Warehouse Name'
+     A                                 12 57'Qty On Hand'
+     A                                 12 71'Min'
+     A          R STKHDR                    OVERLAY
+     A                                  3  2'Filter by Product ID:'
+     A            SFPRID         8A  B  3 24
+     A                                  3 36'Warehouse:'
+     A            SFWID          5A  B  3 47
+     A                                  5  2'Low Stock Only (Y/N):'
+     A            SFLOW          1A  B  5 24
+     A                                  7  2'2=Change  5=Adjust Stock'
+     A          R STKFTR                    OVERLAY
+     A            STMSG         78A  O 22  2
+     A                                 24  2'F3=Exit  F5=Refresh  F12=Cancel'
+     A          R STKADJ
+     A                                      CA03(03 'F3=Exit')
+     A                                      CA12(12 'F12=Cancel')
+     A                                  1 31'STOCK ADJUSTMENT'
+     A                                  4  2'Product ID . . .'
+     A            ADAPRID        8A  O  4 20
+     A                                  6  2'Warehouse ID . .'
+     A            ADAWID         5A  O  6 20
+     A                                  8  2'Current Qty  . .'
+     A            ADAQOH        12A  O  8 20
+     A                                 10  2'Adjust Qty (+/-)'
+     A            ADAADJ        12A  B 10 20
+     A                                 12  2'Reason . . . . .'
+     A            ADAREAS       50A  B 12 20
+     A            ADAMSG        78A  O 23  2
+     A                                 24  2'F3=Exit  F12=Cancel'
